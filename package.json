@@ -1,0 +1,68 @@
+{
+  "name": "dsh-global-memorise",
+  "version": "0.2.0",
+  "description": "Global memory rules for DeepSeek Harness: a sidebar panel with three independent triggers (keyword, task request, person name) whose action is injected into the matching turn only.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "README.md",
+    "README.zh.md",
+    "verify.mjs",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek",
+    "deepseek-harness",
+    "global-memory",
+    "memory",
+    "rules",
+    "trigger",
+    "persona",
+    "sidebar"
+  ],
+  "homepage": "https://github.com/flygosky/dsh-global-memorise#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flygosky/dsh-global-memorise.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flygosky/dsh-global-memorise/issues"
+  },
+  "author": "flygosky",
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

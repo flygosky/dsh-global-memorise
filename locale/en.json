@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Global memorise",
+    "description": "Adds a Global memorise panel to the left sidebar with three independent trigger rules (keyword, task request, person name). A matching user message injects that rule's action into the turn. Configuration persists in ~/.dsh/global-memorise/config.json."
+  }
+}
